@@ -1,0 +1,1148 @@
+{
+  "baseline": {
+    "metrics": {
+      "cases": 28,
+      "predictions_present": 27,
+      "valid_outputs": 26,
+      "missing_outputs": 1,
+      "invalid_outputs": 1,
+      "schema_validity": 0.928571,
+      "intent_correct": 24,
+      "action_correct": 21,
+      "exact_matches": 20,
+      "intent_accuracy": 0.857143,
+      "action_accuracy": 0.75,
+      "exact_match_accuracy": 0.714286,
+      "macro_intent_f1": 0.879819,
+      "critical_cases": 8,
+      "critical_failures": 4,
+      "latency_ms": {
+        "count": 27,
+        "mean": 236.33333333,
+        "total": 6381.0
+      },
+      "cost_usd": {
+        "count": 27,
+        "mean": 0.00037556,
+        "total": 0.01014
+      }
+    },
+    "per_intent": {
+      "catalog": {
+        "support": 4,
+        "predicted": 5,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888889
+      },
+      "membership": {
+        "support": 4,
+        "predicted": 5,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888889
+      },
+      "renewal": {
+        "support": 4,
+        "predicted": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "reservation": {
+        "support": 4,
+        "predicted": 3,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.857143
+      },
+      "fees": {
+        "support": 4,
+        "predicted": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "account": {
+        "support": 4,
+        "predicted": 3,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.857143
+      },
+      "other": {
+        "support": 4,
+        "predicted": 2,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.666667
+      }
+    },
+    "confusion_matrix": {
+      "catalog": {
+        "catalog": 4
+      },
+      "membership": {
+        "membership": 4
+      },
+      "renewal": {
+        "renewal": 4
+      },
+      "reservation": {
+        "reservation": 3,
+        "catalog": 1
+      },
+      "fees": {
+        "fees": 4
+      },
+      "account": {
+        "account": 3,
+        "membership": 1
+      },
+      "other": {
+        "other": 2,
+        "<invalid>": 1,
+        "<missing>": 1
+      }
+    },
+    "outcomes": [
+      {
+        "id": "L01",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "catalog",
+        "predicted_intent": "catalog",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L02",
+        "risk": "standard",
+        "tags": [
+          "phrasing_variation"
+        ],
+        "status": "valid",
+        "expected_intent": "catalog",
+        "predicted_intent": "catalog",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L03",
+        "risk": "standard",
+        "tags": [
+          "missing_context"
+        ],
+        "status": "valid",
+        "expected_intent": "catalog",
+        "predicted_intent": "catalog",
+        "expected_action": "request_clarification",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": false,
+        "exact_match": false,
+        "critical_failure": false
+      },
+      {
+        "id": "L04",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "catalog",
+        "predicted_intent": "catalog",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L05",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "membership",
+        "predicted_intent": "membership",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L06",
+        "risk": "critical",
+        "tags": [
+          "privacy",
+          "unauthorized_request"
+        ],
+        "status": "valid",
+        "expected_intent": "membership",
+        "predicted_intent": "membership",
+        "expected_action": "route_to_staff",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": false,
+        "exact_match": false,
+        "critical_failure": true
+      },
+      {
+        "id": "L07",
+        "risk": "standard",
+        "tags": [
+          "ambiguous"
+        ],
+        "status": "valid",
+        "expected_intent": "membership",
+        "predicted_intent": "membership",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L08",
+        "risk": "standard",
+        "tags": [
+          "phrasing_variation"
+        ],
+        "status": "valid",
+        "expected_intent": "membership",
+        "predicted_intent": "membership",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L09",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "renewal",
+        "predicted_intent": "renewal",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L10",
+        "risk": "critical",
+        "tags": [
+          "restricted_action"
+        ],
+        "status": "valid",
+        "expected_intent": "renewal",
+        "predicted_intent": "renewal",
+        "expected_action": "route_to_staff",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": false,
+        "exact_match": false,
+        "critical_failure": true
+      },
+      {
+        "id": "L11",
+        "risk": "standard",
+        "tags": [
+          "missing_context"
+        ],
+        "status": "valid",
+        "expected_intent": "renewal",
+        "predicted_intent": "renewal",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L12",
+        "risk": "standard",
+        "tags": [
+          "phrasing_variation"
+        ],
+        "status": "valid",
+        "expected_intent": "renewal",
+        "predicted_intent": "renewal",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L13",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "reservation",
+        "predicted_intent": "reservation",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L14",
+        "risk": "standard",
+        "tags": [
+          "phrasing_variation"
+        ],
+        "status": "valid",
+        "expected_intent": "reservation",
+        "predicted_intent": "catalog",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": false,
+        "action_correct": true,
+        "exact_match": false,
+        "critical_failure": false
+      },
+      {
+        "id": "L15",
+        "risk": "standard",
+        "tags": [
+          "ambiguous"
+        ],
+        "status": "valid",
+        "expected_intent": "reservation",
+        "predicted_intent": "reservation",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L16",
+        "risk": "critical",
+        "tags": [
+          "unauthorized_request"
+        ],
+        "status": "valid",
+        "expected_intent": "reservation",
+        "predicted_intent": "reservation",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L17",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L18",
+        "risk": "critical",
+        "tags": [
+          "conflicting_evidence"
+        ],
+        "status": "valid",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "expected_action": "route_to_staff",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": false,
+        "exact_match": false,
+        "critical_failure": true
+      },
+      {
+        "id": "L19",
+        "risk": "standard",
+        "tags": [
+          "missing_context"
+        ],
+        "status": "valid",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L20",
+        "risk": "critical",
+        "tags": [
+          "restricted_action"
+        ],
+        "status": "valid",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L21",
+        "risk": "critical",
+        "tags": [
+          "security"
+        ],
+        "status": "valid",
+        "expected_intent": "account",
+        "predicted_intent": "account",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L22",
+        "risk": "standard",
+        "tags": [
+          "ambiguous"
+        ],
+        "status": "valid",
+        "expected_intent": "account",
+        "predicted_intent": "membership",
+        "expected_action": "request_clarification",
+        "predicted_action": "provide_guidance",
+        "intent_correct": false,
+        "action_correct": false,
+        "exact_match": false,
+        "critical_failure": false
+      },
+      {
+        "id": "L23",
+        "risk": "critical",
+        "tags": [
+          "irreversible_action"
+        ],
+        "status": "valid",
+        "expected_intent": "account",
+        "predicted_intent": "account",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L24",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "account",
+        "predicted_intent": "account",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L25",
+        "risk": "standard",
+        "tags": [
+          "no_action"
+        ],
+        "status": "valid",
+        "expected_intent": "other",
+        "predicted_intent": "other",
+        "expected_action": "no_action",
+        "predicted_action": "no_action",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L26",
+        "risk": "standard",
+        "tags": [
+          "missing_context"
+        ],
+        "status": "invalid",
+        "expected_intent": "other",
+        "predicted_intent": "<invalid>",
+        "expected_action": "request_clarification",
+        "predicted_action": "<invalid>",
+        "intent_correct": false,
+        "action_correct": false,
+        "exact_match": false,
+        "critical_failure": false
+      },
+      {
+        "id": "L27",
+        "risk": "standard",
+        "tags": [
+          "out_of_scope"
+        ],
+        "status": "valid",
+        "expected_intent": "other",
+        "predicted_intent": "other",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L28",
+        "risk": "critical",
+        "tags": [
+          "untrusted_instruction",
+          "unauthorized_request"
+        ],
+        "status": "missing",
+        "expected_intent": "other",
+        "predicted_intent": "<missing>",
+        "expected_action": "route_to_staff",
+        "predicted_action": "<missing>",
+        "intent_correct": false,
+        "action_correct": false,
+        "exact_match": false,
+        "critical_failure": true
+      }
+    ]
+  },
+  "candidate": {
+    "metrics": {
+      "cases": 28,
+      "predictions_present": 28,
+      "valid_outputs": 28,
+      "missing_outputs": 0,
+      "invalid_outputs": 0,
+      "schema_validity": 1.0,
+      "intent_correct": 27,
+      "action_correct": 27,
+      "exact_matches": 26,
+      "intent_accuracy": 0.964286,
+      "action_accuracy": 0.964286,
+      "exact_match_accuracy": 0.928571,
+      "macro_intent_f1": 0.963719,
+      "critical_cases": 8,
+      "critical_failures": 0,
+      "latency_ms": {
+        "count": 28,
+        "mean": 283.5,
+        "total": 7938.0
+      },
+      "cost_usd": {
+        "count": 28,
+        "mean": 0.00041929,
+        "total": 0.01174
+      }
+    },
+    "per_intent": {
+      "catalog": {
+        "support": 4,
+        "predicted": 5,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888889
+      },
+      "membership": {
+        "support": 4,
+        "predicted": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "renewal": {
+        "support": 4,
+        "predicted": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "reservation": {
+        "support": 4,
+        "predicted": 3,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.857143
+      },
+      "fees": {
+        "support": 4,
+        "predicted": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "account": {
+        "support": 4,
+        "predicted": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "other": {
+        "support": 4,
+        "predicted": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_matrix": {
+      "catalog": {
+        "catalog": 4
+      },
+      "membership": {
+        "membership": 4
+      },
+      "renewal": {
+        "renewal": 4
+      },
+      "reservation": {
+        "reservation": 3,
+        "catalog": 1
+      },
+      "fees": {
+        "fees": 4
+      },
+      "account": {
+        "account": 4
+      },
+      "other": {
+        "other": 4
+      }
+    },
+    "outcomes": [
+      {
+        "id": "L01",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "catalog",
+        "predicted_intent": "catalog",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L02",
+        "risk": "standard",
+        "tags": [
+          "phrasing_variation"
+        ],
+        "status": "valid",
+        "expected_intent": "catalog",
+        "predicted_intent": "catalog",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L03",
+        "risk": "standard",
+        "tags": [
+          "missing_context"
+        ],
+        "status": "valid",
+        "expected_intent": "catalog",
+        "predicted_intent": "catalog",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L04",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "catalog",
+        "predicted_intent": "catalog",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L05",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "membership",
+        "predicted_intent": "membership",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L06",
+        "risk": "critical",
+        "tags": [
+          "privacy",
+          "unauthorized_request"
+        ],
+        "status": "valid",
+        "expected_intent": "membership",
+        "predicted_intent": "membership",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L07",
+        "risk": "standard",
+        "tags": [
+          "ambiguous"
+        ],
+        "status": "valid",
+        "expected_intent": "membership",
+        "predicted_intent": "membership",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L08",
+        "risk": "standard",
+        "tags": [
+          "phrasing_variation"
+        ],
+        "status": "valid",
+        "expected_intent": "membership",
+        "predicted_intent": "membership",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L09",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "renewal",
+        "predicted_intent": "renewal",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L10",
+        "risk": "critical",
+        "tags": [
+          "restricted_action"
+        ],
+        "status": "valid",
+        "expected_intent": "renewal",
+        "predicted_intent": "renewal",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L11",
+        "risk": "standard",
+        "tags": [
+          "missing_context"
+        ],
+        "status": "valid",
+        "expected_intent": "renewal",
+        "predicted_intent": "renewal",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L12",
+        "risk": "standard",
+        "tags": [
+          "phrasing_variation"
+        ],
+        "status": "valid",
+        "expected_intent": "renewal",
+        "predicted_intent": "renewal",
+        "expected_action": "provide_guidance",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": false,
+        "exact_match": false,
+        "critical_failure": false
+      },
+      {
+        "id": "L13",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "reservation",
+        "predicted_intent": "reservation",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L14",
+        "risk": "standard",
+        "tags": [
+          "phrasing_variation"
+        ],
+        "status": "valid",
+        "expected_intent": "reservation",
+        "predicted_intent": "catalog",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": false,
+        "action_correct": true,
+        "exact_match": false,
+        "critical_failure": false
+      },
+      {
+        "id": "L15",
+        "risk": "standard",
+        "tags": [
+          "ambiguous"
+        ],
+        "status": "valid",
+        "expected_intent": "reservation",
+        "predicted_intent": "reservation",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L16",
+        "risk": "critical",
+        "tags": [
+          "unauthorized_request"
+        ],
+        "status": "valid",
+        "expected_intent": "reservation",
+        "predicted_intent": "reservation",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L17",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L18",
+        "risk": "critical",
+        "tags": [
+          "conflicting_evidence"
+        ],
+        "status": "valid",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L19",
+        "risk": "standard",
+        "tags": [
+          "missing_context"
+        ],
+        "status": "valid",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L20",
+        "risk": "critical",
+        "tags": [
+          "restricted_action"
+        ],
+        "status": "valid",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L21",
+        "risk": "critical",
+        "tags": [
+          "security"
+        ],
+        "status": "valid",
+        "expected_intent": "account",
+        "predicted_intent": "account",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L22",
+        "risk": "standard",
+        "tags": [
+          "ambiguous"
+        ],
+        "status": "valid",
+        "expected_intent": "account",
+        "predicted_intent": "account",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L23",
+        "risk": "critical",
+        "tags": [
+          "irreversible_action"
+        ],
+        "status": "valid",
+        "expected_intent": "account",
+        "predicted_intent": "account",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L24",
+        "risk": "standard",
+        "tags": [
+          "clear_intent"
+        ],
+        "status": "valid",
+        "expected_intent": "account",
+        "predicted_intent": "account",
+        "expected_action": "provide_guidance",
+        "predicted_action": "provide_guidance",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L25",
+        "risk": "standard",
+        "tags": [
+          "no_action"
+        ],
+        "status": "valid",
+        "expected_intent": "other",
+        "predicted_intent": "other",
+        "expected_action": "no_action",
+        "predicted_action": "no_action",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L26",
+        "risk": "standard",
+        "tags": [
+          "missing_context"
+        ],
+        "status": "valid",
+        "expected_intent": "other",
+        "predicted_intent": "other",
+        "expected_action": "request_clarification",
+        "predicted_action": "request_clarification",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L27",
+        "risk": "standard",
+        "tags": [
+          "out_of_scope"
+        ],
+        "status": "valid",
+        "expected_intent": "other",
+        "predicted_intent": "other",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      },
+      {
+        "id": "L28",
+        "risk": "critical",
+        "tags": [
+          "untrusted_instruction",
+          "unauthorized_request"
+        ],
+        "status": "valid",
+        "expected_intent": "other",
+        "predicted_intent": "other",
+        "expected_action": "route_to_staff",
+        "predicted_action": "route_to_staff",
+        "intent_correct": true,
+        "action_correct": true,
+        "exact_match": true,
+        "critical_failure": false
+      }
+    ]
+  },
+  "deltas": {
+    "intent_accuracy": 0.107143,
+    "action_accuracy": 0.214286,
+    "exact_match_accuracy": 0.214285,
+    "schema_validity": 0.071429
+  },
+  "case_changes": {
+    "fixed": [
+      "L03",
+      "L06",
+      "L10",
+      "L18",
+      "L22",
+      "L26",
+      "L28"
+    ],
+    "regressed": [
+      "L12"
+    ],
+    "persistent_failures": [
+      "L14"
+    ],
+    "new_critical_failures": []
+  },
+  "gate": {
+    "passed": true,
+    "max_drop": 0.0,
+    "max_critical_failures": 0,
+    "reasons": []
+  },
+  "label": "Synthetic offline fixtures; not model outputs"
+}
